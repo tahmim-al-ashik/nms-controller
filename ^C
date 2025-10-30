@@ -1,0 +1,5 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      875       1     875      10472  cons1     197609 11:11:37 /usr/bin/bash
+      968     794     968       6028  cons0     197609 11:13:59 /usr/bin/winpty
+      794       1     794       5748  cons0     197609 10:38:44 /usr/bin/bash
+     1165     875    1165      21636  cons1     197609 12:43:47 /usr/bin/PS
